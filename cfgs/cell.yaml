@@ -1,0 +1,32 @@
+data_path: "dataset/"
+result_path: "result/"
+
+train_battery_data: ""
+train_battery_sets: [""]
+test_battery_data: ""
+
+segment_width: 200
+segment_position: 13
+test_size: 0.3
+shuffle: True
+feature_estimator: "SVR"
+time_estimator: "LSTM"
+cycle_estimator: "MLP"
+
+known_cycles: 50
+max_capacity: 1.1
+valid_SOH: 0.8
+filter_feature_param: 23
+filter_sliding_param: 20
+hidden_size: 100
+sliding_window_size: 5
+feature: "PIP"
+
+PIP:
+  dimension: 8
+
+emprical_model:
+  mapper: [0, 1]
+  name: "fun_2"
+  parameter: [-3.75e-14, 5.993e-11, -3.743e-08, 1.112e-05, -0.001737, 1.125]
+
